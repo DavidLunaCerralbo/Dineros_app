@@ -1,0 +1,284 @@
+/* Análisis técnico: botón, gráfica a todo el ancho y panel «Resumen» debajo */
+/* Una columna: la gráfica a todo el ancho y el resumen debajo, con y sin análisis */
+.analysis-layout {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.analysis-main {
+  min-width: 0;
+}
+
+.an-toggle {
+  position: relative;
+  margin-left: auto;
+  /* Relleno simétrico: el texto queda centrado con y sin anillo; el anillo se coloca sobre el relleno izquierdo sin moverlo */
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s var(--e), border-color 0.2s var(--e);
+}
+
+.an-toggle:hover {
+  background: var(--surface);
+}
+
+.an-toggle[aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.an-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.pf-ma-toggles {
+  align-items: center;
+}
+
+/* Ancho: las casillas fluyen con el resto de la fila */
+.ma-checks {
+  display: contents;
+}
+
+/* Muestra de la leyenda para las velas: una hueca verde y una rellena roja */
+.key-candle {
+  position: relative;
+  display: inline-block;
+  width: 14px;
+  height: 12px;
+  flex: none;
+}
+
+.key-candle::before,
+.key-candle::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  width: 5px;
+  box-sizing: border-box;
+  border-radius: 1px;
+}
+
+.key-candle::before {
+  left: 0;
+  height: 9px;
+  border: 1.5px solid var(--up);
+}
+
+.key-candle::after {
+  right: 0;
+  height: 12px;
+  background: var(--down);
+}
+
+.analysis-panel {
+  padding: var(--space-4) var(--space-5) var(--space-3-5);
+  border: 1px solid var(--rule);
+  border-radius: var(--r);
+  background: var(--surface);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.analysis-panel h3 {
+  margin: 0 0 var(--space-2-5);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.an-section h4,
+.an-col h4 {
+  margin: 0 0 var(--space-1-5);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Zona en la que está el precio: fila propia sobre las tres columnas, sin número */
+.an-pricezone {
+  margin: 0 0 var(--space-3-5);
+  padding: var(--space-1-5) var(--space-2);
+  border-radius: var(--r);
+  background: var(--paper);
+  transition: background 0.2s var(--e);
+}
+
+/* Patrones, soportes y resistencias: tres columnas iguales */
+.an-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+  padding-bottom: var(--space-3-5);
+}
+
+.an-col {
+  min-width: 0;
+}
+
+.an-list {
+  margin: 0 calc(-1 * var(--space-2));
+  padding: 0;
+  list-style: none;
+}
+
+.an-item {
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--r);
+  transition: background 0.2s var(--e);
+}
+
+.an-item:hover,
+.an-item.is-highlight,
+.an-pricezone.is-highlight {
+  background: var(--hover);
+}
+
+/* Fila de nivel: número, rango y toques en una línea */
+.an-list li:has(.an-badge) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--space-2);
+}
+
+.an-badge {
+  min-width: 2rem;
+  padding: 0 var(--space-1);
+  border: 1px solid currentColor;
+  border-radius: var(--r);
+  font-family: var(--font-num);
+  font-size: var(--text-label);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.an-badge.support {
+  color: var(--up);
+}
+
+.an-badge.resistance {
+  color: var(--down);
+}
+
+.an-touches {
+  color: var(--muted);
+}
+
+.an-level-note {
+  flex-basis: 100%;
+  padding-left: var(--space-8);
+}
+
+/* Cifras: etiqueta y cifra en una rejilla compacta de cinco bloques */
+.an-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 0 var(--space-5);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--rule);
+}
+
+.an-section {
+  padding: 0 0 var(--space-2-5);
+}
+
+.an-section dl {
+  margin: 0;
+}
+
+.an-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-0-5);
+  padding: var(--space-1) 0;
+}
+
+.an-row dt {
+  color: var(--muted);
+  font-size: var(--text-label);
+}
+
+.an-row dd {
+  margin: 0;
+  font-family: var(--font-num);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.an-note,
+.an-since {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+/* «datos desde AAAA» en su propia línea bajo la cifra, para que la fila de Riesgo no parta a medias */
+.an-since {
+  display: block;
+}
+
+.an-row dd .an-note {
+  margin-left: var(--space-2);
+}
+
+.an-note-block {
+  margin: var(--space-0-5) 0 var(--space-1-5);
+}
+
+.an-empty {
+  margin: 0 0 var(--space-2);
+  color: var(--muted);
+}
+
+.an-asof {
+  margin: var(--space-1) 0 var(--space-1);
+  padding-top: var(--space-2-5);
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.an-disclaimer {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.analysis-notice {
+  margin: 0;
+}
+
+.an-spinner {
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  position: absolute;
+  left: 0.2rem;
+  top: calc(50% - 0.35em);
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  vertical-align: -0.1em;
+  box-sizing: border-box;
+  animation: an-spin 0.8s linear infinite;
+}
+
+@keyframes an-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes an-pulse {
+  50% {
+    opacity: 0.35;
+  }
+}

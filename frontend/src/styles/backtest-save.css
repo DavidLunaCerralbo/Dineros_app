@@ -1,0 +1,66 @@
+/* Bloque de guardar una prueba, bajo el resultado: filetes y tokens de la identidad, sin color nuevo */
+.bt-save {
+  display: grid;
+  gap: var(--space-3-5);
+  max-width: 40rem;
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--rule);
+}
+
+.bt-save-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+
+.bt-save-field input,
+.bt-save-field textarea {
+  width: 100%;
+  padding: var(--pad-control-y) var(--space-3);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+.bt-save-field textarea {
+  resize: vertical;
+  min-height: 5.5rem;
+  line-height: 1.5;
+}
+
+.bt-save-field input:focus-visible,
+.bt-save-field textarea:focus-visible {
+  outline-offset: 0;
+  border-color: var(--accent);
+}
+
+.bt-save-field :disabled {
+  opacity: 0.6;
+}
+
+.bt-save-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* Desactivado: mismo apagado que los botones de la tarjeta del montaje (backtest.css), para que no se lea como activo */
+.bt-save .pf-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.bt-save-delete {
+  margin-left: auto;
+}
+
+.bt-save-hint {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.87rem;
+}

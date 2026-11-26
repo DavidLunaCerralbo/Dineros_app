@@ -1,0 +1,99 @@
+/* Colección de pruebas guardadas */
+.bc-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-6);
+}
+
+.bc-head .headline {
+  flex: 1 1 520px;
+}
+
+.bc-new {
+  flex: none;
+  margin-top: var(--space-1);
+}
+
+/* Color solo si se distingue del azar, apagado como en el resultado */
+.bc-pos {
+  color: color-mix(in srgb, var(--up) 85%, var(--ink));
+}
+
+.bc-neg {
+  color: color-mix(in srgb, var(--down) 85%, var(--ink));
+}
+
+.bc-gray {
+  color: var(--muted);
+}
+
+.bc-running {
+  margin: 0 0 var(--space-4);
+  color: var(--muted);
+}
+
+.bc-table th.bc-left,
+.bc-table td.bc-left {
+  text-align: left;
+}
+
+.bc-table.dense th.name,
+.bc-table.dense td {
+  height: calc(var(--row-h) + 6px);
+}
+
+/* Columna del nombre de ancho fijo: el nombre y la nota se recortan con elipsis dentro de ella, nunca sobre «Condición» */
+.bc-table th.name {
+  width: 18rem;
+  max-width: 18rem;
+}
+
+.bc-table th.name .sym,
+.bc-table th.name .bc-note {
+  display: block;
+  overflow: hidden;
+  max-width: 17rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bc-table th.name .sym {
+  padding: 0;
+  text-align: left;
+}
+
+.bc-table td.bc-cond {
+  min-width: 15rem;
+  max-width: 24rem;
+  white-space: normal;
+}
+
+.bc-cond span {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.bc-note {
+  margin-top: var(--space-0-5);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.bc-disclaimer {
+  margin: var(--space-6) 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Puntos de partida de la colección vacía: botones secundarios en fila bajo el texto */
+.bc-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-6);
+}

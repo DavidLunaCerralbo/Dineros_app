@@ -1,0 +1,403 @@
+/* Mi cartera */
+.pf-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.pf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.pf-btn {
+  padding: var(--space-2-5) var(--space-4);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r);
+  background: none;
+  color: var(--ink);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.pf-btn:hover:not(:disabled) {
+  background: var(--fill-2);
+}
+
+.pf-btn.pf-primary {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.pf-btn.pf-primary:hover:not(:disabled) {
+  background: var(--ink-hover);
+}
+
+.pf-head {
+  margin-top: calc(-1 * var(--space-2));
+}
+
+/* Aportado y Ganancia: tarjetas con la cifra en grande; el total ya cuenta en el titular */
+.pf-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-3);
+  margin: 0 0 var(--space-5);
+}
+
+/* Aportado y Ganancia no se pulsan: no llevan .is-clickable, así que no suben al pasar el ratón (F-M3) */
+.pf-figures > .card {
+  padding: var(--space-5) var(--space-6);
+}
+
+/* Densidad común: la tabla de posiciones no lleva .dense (su .tsx es de otra tarea); sus celdas siguen en Plex Mono hasta que lleven .num */
+.pf-head ~ .table-wrap th,
+.pf-head ~ .table-wrap td {
+  height: var(--row-h);
+  padding: var(--space-1-5) var(--space-2-5);
+}
+
+.pf-head ~ .table-wrap td {
+  font-family: var(--font-num);
+}
+
+.pf-head ~ .table-wrap thead th {
+  height: auto;
+  font-size: var(--text-label);
+}
+
+/* Las dos tablas (vivas y cerradas) comparten rejilla: ancho fijo en porcentaje, así Posición, Ganancia y Fuente caen en la misma vertical a cualquier ancho.
+   Vivas: 40 / 20 / 20 / 20. Cerradas, sin Valor: su primera columna absorbe el hueco (60) y Ganancia y Fuente quedan donde las de las vivas.
+   Cada celda alinea como su cabecera: texto a la izquierda (Posición, Fuente), cifras a la derecha (Valor, Ganancia). */
+.pf-head ~ .table-wrap table,
+.pf-closed table {
+  table-layout: fixed;
+}
+
+.pf-head ~ .table-wrap th:nth-child(1) {
+  width: 40%;
+}
+
+.pf-head ~ .table-wrap th:nth-child(n + 2) {
+  width: 20%;
+}
+
+.pf-closed th:nth-child(1) {
+  width: 60%;
+}
+
+.pf-closed th:nth-child(n + 2) {
+  width: 20%;
+}
+
+/* Con ancho fijo la primera columna no crece: un nombre largo se parte en varias líneas en vez de pintarse sobre Valor y Ganancia. */
+.pf-head ~ .table-wrap th.name,
+.pf-closed th.name,
+.pf-head ~ .table-wrap th.name .sym,
+.pf-closed th.name .sym {
+  overflow-wrap: anywhere;
+  white-space: normal;
+  text-align: left;
+}
+
+.pf-head ~ .table-wrap th:nth-child(4),
+.pf-head ~ .table-wrap td:nth-child(4),
+.pf-closed th:nth-child(3),
+.pf-closed td:nth-child(3) {
+  text-align: left;
+}
+
+/* En el resumen de una posición: sin cajas, el valor toma tratamiento de titular */
+.pf-figures-flat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-10);
+}
+
+.pf-title {
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.pf-figures-flat .pf-lead dd {
+  font-family: var(--font-num);
+  font-weight: 500;
+  font-size: 1.9rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.pf-figures dt {
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+
+.pf-figures dd {
+  margin: 0;
+  font-family: var(--font-num);
+  font-size: 1.9rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.pf-figures .pf-sub {
+  display: block;
+  font-size: 0.87rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.pf-list .pf-sub,
+.pf-form .pf-sub {
+  color: var(--muted);
+}
+
+.pf-legend label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5);
+  cursor: pointer;
+}
+
+.pf-legend input:disabled + span {
+  color: var(--muted);
+}
+
+.pf-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+  padding: var(--space-5) var(--space-6);
+  border: 1px solid var(--rule);
+  border-radius: var(--r);
+  background: var(--surface);
+}
+
+.pf-form label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+
+.pf-form input,
+.pf-form select {
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.pf-form .pf-error {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--down);
+  font-size: 0.87rem;
+}
+
+.pf-empty {
+  margin: 0 0 var(--space-4);
+  color: var(--muted);
+}
+
+.pf-detail {
+  margin-top: var(--space-3-5);
+}
+
+.pf-ma-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3-5);
+  margin-bottom: var(--space-2);
+}
+
+.pf-list {
+  list-style: none;
+  margin: 0 0 var(--space-3-5);
+  padding: 0;
+}
+
+.pf-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2-5);
+  padding: var(--space-1) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+/* El importe del titular cuenta sobre su sitio: reserva el ancho del valor final para que el titular no cambie de líneas */
+.pf-headline .headline-line:first-child > span:last-child > .w {
+  min-width: calc(var(--count-ch, 0) * 1ch);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reparto: árbol plegable por clase, tipo, sector e industria; la sangría crece con --lvl */
+.bd {
+  margin: 0 0 var(--space-5);
+  padding: var(--space-4) 0 var(--space-1);
+}
+
+.bd-title,
+.bd > .banner,
+.bd > .pf-empty,
+.bd-pending {
+  margin: 0 var(--space-4) var(--space-3);
+}
+
+.bd-pending {
+  color: var(--muted);
+}
+
+.bd-table th,
+.bd-table td {
+  border-bottom-color: var(--rule);
+}
+
+.bd-table th.name {
+  padding-left: calc(var(--space-4) + var(--lvl, 0) * var(--space-6));
+  text-align: left;
+}
+
+.bd-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 24px; /* objetivo de clic de al menos 24 px */
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.bd-toggle:disabled {
+  cursor: default;
+}
+
+.bd-toggle:hover:not(:disabled) {
+  color: var(--ink-hover);
+}
+
+.bd-chevron {
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid var(--muted);
+  border-bottom: 1.5px solid var(--muted);
+  transform: rotate(-45deg);
+  transition: transform 0.15s var(--e);
+}
+
+.bd-toggle[aria-expanded='true'] .bd-chevron {
+  transform: rotate(45deg);
+}
+
+.bd-toggle:disabled .bd-chevron {
+  visibility: hidden;
+}
+
+/* Las posiciones son la hoja: enlaces discretos, sin chevron */
+.bd-open {
+  color: var(--accent);
+  font-weight: 400;
+}
+
+.bd-position .name .bd-toggle {
+  padding-left: var(--space-3-5);
+}
+
+.bd-asset th.name .bd-toggle {
+  font-weight: 600;
+}
+
+.bd-weight {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2-5);
+}
+
+.bd-bar {
+  display: inline-block;
+  width: 96px;
+  height: 6px;
+  border-radius: var(--r);
+  background: var(--track);
+  overflow: hidden;
+}
+
+.bd-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+
+.pf-head ~ p.muted {
+  margin: 0 0 var(--space-5);
+  color: var(--muted);
+}
+
+/* Posiciones cerradas: bloque plegado debajo de las vivas; el summary imita al de «Ver los datos en tabla» (charts.css) sin su flex, que quitaría el triángulo */
+.pf-closed {
+  margin: var(--space-5) 0;
+  font-size: 0.87rem;
+}
+
+.pf-closed summary {
+  padding: var(--space-1-5) 0;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.pf-closed th,
+.pf-closed td {
+  height: var(--row-h);
+  padding: var(--space-1-5) var(--space-2-5);
+}
+
+.pf-closed td {
+  font-family: var(--font-num);
+}
+
+.pf-closed thead th {
+  height: auto;
+  font-size: var(--text-label);
+}
+
+.pf-closed .pf-sub {
+  display: block;
+  font-weight: 400;
+}
+
+.bd-pct {
+  display: inline-block;
+  min-width: 6ch;
+  text-align: right;
+}
+
+.bd-share {
+  color: var(--muted);
+}
+
+.bd-gain .bd-sub {
+  margin-left: var(--space-2);
+  font-size: 12px;
+}
+
+.bd-gain:not(.up):not(.down) {
+  color: var(--muted);
+}
+
+.pf-class {
+  margin-top: var(--space-3-5);
+}

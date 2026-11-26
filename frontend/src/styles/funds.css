@@ -1,0 +1,172 @@
+/* Fondos y su comparación */
+.funds-add-title {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.funds-candidates {
+  flex-basis: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.funds-candidates legend {
+  padding: 0;
+  margin-bottom: var(--space-1);
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+
+.pf-form .funds-candidate {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.pf-form .funds-candidate input {
+  padding: 0;
+}
+
+.funds-table thead th:first-child {
+  left: auto;
+  padding-left: var(--space-4);
+}
+
+/* «Nombre» y «Grupo» a la izquierda, como sus columnas */
+.funds-table thead th:nth-child(2),
+.funds-table thead th:nth-child(3),
+.funds-table thead th:nth-child(4) {
+  text-align: left;
+}
+
+.funds-table th.name {
+  position: static;
+  min-width: 14rem;
+  padding-left: var(--space-2);
+}
+
+.funds-table td:first-child {
+  padding-left: var(--space-4);
+  text-align: left;
+}
+
+.funds-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Casilla con el estilo de la app, no la nativa */
+.funds-table input[type='checkbox'] {
+  appearance: none;
+  display: grid;
+  place-content: center;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  border: 1px solid var(--muted);
+  border-radius: 3px;
+  background: var(--surface);
+  cursor: pointer;
+  transition: background-color 0.2s var(--e), border-color 0.2s var(--e);
+}
+
+.funds-table input[type='checkbox']:hover:not(:disabled) {
+  border-color: var(--ink);
+}
+
+.funds-table input[type='checkbox']:checked {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.funds-table input[type='checkbox']:checked::after {
+  content: '';
+  width: 8px;
+  height: 4px;
+  margin-top: calc(-1 * var(--space-0-5));
+  border-left: 2px solid var(--on-ink);
+  border-bottom: 2px solid var(--on-ink);
+  transform: rotate(-45deg);
+}
+
+.funds-table input[type='checkbox']:disabled {
+  border-color: var(--rule-strong);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* El formulario va bajo la tabla, en una fila compacta */
+.funds-form {
+  margin-top: var(--space-7);
+  align-items: flex-end;
+}
+
+.funds-table td.funds-left {
+  text-align: left;
+}
+
+.funds-table .pf-sub {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.funds-edit {
+  width: 9rem;
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-family: var(--font-num);
+}
+
+.funds-edit.funds-edit-ter {
+  width: 5rem;
+}
+
+td.funds-actions {
+  text-align: right;
+}
+
+td.funds-actions > * + * {
+  margin-left: var(--space-2);
+}
+
+.funds-actions .pf-btn {
+  padding: var(--pad-row-y) var(--space-3);
+}
+
+/* D-M3: el campo con el error se marca */
+.pf-form input[aria-invalid='true'],
+.funds-edit[aria-invalid='true'] {
+  border-color: var(--down);
+  outline-color: var(--down);
+}
+
+.funds-compare-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.funds-compare-bar .sub {
+  margin: 0;
+}
+
+.funds-table tbody tr {
+  transition: background-color 0.3s var(--e);
+}
+
+.funds-table th.name .sym {
+  text-align: left;
+}

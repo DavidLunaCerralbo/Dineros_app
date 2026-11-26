@@ -1,0 +1,102 @@
+{
+ "zones": [
+  {
+   "id": "z1",
+   "role": "resistance",
+   "low": 192.109053450237,
+   "high": 198.26570683867885,
+   "touches": 9,
+   "last_touch": "2026-07-17",
+   "flipped": false,
+   "broken_at": null,
+   "extreme": null,
+   "distance_atr": 1.3288538745656089,
+   "strength": 0.4959685579124522
+  },
+  {
+   "id": "z2",
+   "role": "support",
+   "low": 166.70703981233302,
+   "high": 171.96177519528158,
+   "touches": 6,
+   "last_touch": "2026-02-05",
+   "flipped": false,
+   "broken_at": null,
+   "extreme": null,
+   "distance_atr": 1.4173400666105018,
+   "strength": 0.6530800086935885
+  },
+  {
+   "id": "z3",
+   "role": "support",
+   "low": 161.48706935362372,
+   "high": 166.39532418558525,
+   "touches": 3,
+   "last_touch": "2026-03-30",
+   "flipped": false,
+   "broken_at": null,
+   "extreme": null,
+   "distance_atr": 2.176080470313508,
+   "strength": 0.5797695243588564
+  },
+  {
+   "id": "z4",
+   "role": "resistance",
+   "low": 204.53935865581812,
+   "high": 211.4622064528568,
+   "touches": 3,
+   "last_touch": "2026-09-14",
+   "flipped": true,
+   "broken_at": "2026-11-05",
+   "extreme": null,
+   "distance_atr": 3.023178458291482,
+   "strength": 0.32960399438354665
+  },
+  {
+   "id": "z5",
+   "role": "resistance",
+   "low": 210.78910404423704,
+   "high": 217.252792176878,
+   "touches": 3,
+   "last_touch": "2026-07-22",
+   "flipped": false,
+   "broken_at": null,
+   "extreme": null,
+   "distance_atr": 3.8750559527291206,
+   "strength": 1.0
+  },
+  {
+   "id": "z6",
+   "role": "resistance",
+   "low": 240.4294695941471,
+   "high": 246.34648392428954,
+   "touches": 1,
+   "last_touch": "2026-10-06",
+   "flipped": false,
+   "broken_at": null,
+   "extreme": "max",
+   "distance_atr": 7.915214194321251,
+   "strength": 0.45871855394812827
+  },
+  {
+   "id": "z7",
+   "role": "support",
+   "low": 1.600665386294849,
+   "high": 1.6758206745215931,
+   "touches": 1,
+   "last_touch": "2016-11-10",
+   "flipped": false,
+   "broken_at": null,
+   "extreme": "min",
+   "distance_atr": 24.628329196483726,
+   "strength": 0.01889871503808476
+  }
+ ],
+ "price_zone": {
+  "id": "zp",
+  "low": 181.6324536091754,
+  "high": 186.52772800766468,
+  "touches": 3,
+  "extreme": null
+ }
+}

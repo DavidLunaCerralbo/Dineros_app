@@ -1,0 +1,120 @@
+/* Oportunidades, modo «Pruebas guardadas»: lista de pruebas a la izquierda y tabla densa por prueba a la derecha */
+.watch {
+  margin-bottom: var(--space-8);
+}
+
+.watch-hint {
+  margin: calc(-1 * var(--space-3)) 0 var(--space-6);
+}
+
+.watch-cols {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) minmax(0, 1fr);
+  gap: var(--space-6) var(--space-10);
+  align-items: start;
+}
+
+/* Portátil de 16" con la ventana partida: las dos columnas se apilan */
+@media (max-width: 1100px) {
+  .watch-cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.watch-title {
+  margin: 0;
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--rule);
+  font-size: var(--text-tab);
+  font-weight: 500;
+}
+
+.watch-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.watch-pick {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  align-items: start;
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.watch-pick label {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  gap: var(--space-2-5);
+  align-items: start;
+  min-height: 24px;
+  cursor: pointer;
+}
+
+.watch-pick input {
+  width: 16px;
+  height: 16px;
+  margin: var(--space-1) 0 0;
+  accent-color: var(--ink);
+  cursor: pointer;
+}
+
+.watch-pick-name small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Una prueba que no gana al azar se puede vigilar igual, pero no destaca */
+.watch-pick.muted .watch-pick-name {
+  color: var(--muted);
+}
+
+.watch-count {
+  min-width: 2ch;
+  padding-top: var(--pad-badge-y);
+  font-family: var(--font-num);
+  font-weight: 500;
+  text-align: right;
+}
+
+.watch-count.zero {
+  color: var(--muted);
+}
+
+.watch-note {
+  margin: var(--space-3) 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* La fila de grupo es de la tabla de Oportunidades, no pinchable: lleva la evidencia de la prueba en mono apagado */
+table.rows-clickable.watch-table tbody tr.watch-group {
+  cursor: default;
+}
+
+.watch-table .watch-group th {
+  height: auto;
+  padding: var(--space-2-5) var(--space-4);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+}
+
+.watch-group small {
+  margin-left: var(--space-2);
+  color: var(--muted);
+  font-family: var(--font-num);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.watch-table td.empty {
+  padding-left: var(--space-4);
+  color: var(--muted);
+  text-align: left;
+}

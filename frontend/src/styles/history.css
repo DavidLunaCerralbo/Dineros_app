@@ -1,0 +1,96 @@
+/* Histórico */
+.hist-patterns {
+  max-width: 880px;
+  margin-bottom: var(--space-7);
+  padding: var(--space-6) var(--space-7);
+  border: 1px solid var(--rule);
+  border-radius: var(--r);
+  background: var(--surface);
+  font-size: 1.05rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.hist-patterns p,
+.hist-patterns ul {
+  margin: 0;
+}
+
+.hist-patterns ul {
+  padding-left: var(--space-5);
+}
+
+.hist-patterns li + li {
+  margin-top: var(--space-2-5);
+}
+
+.hist-patterns li::marker {
+  color: var(--accent);
+}
+
+.hist-filter {
+  margin-bottom: var(--space-5);
+}
+
+/* Densidad común; sus celdas siguen en Plex Mono hasta que lleven .num (su .tsx es de otra tarea) */
+.hist-table th,
+.hist-table td {
+  height: var(--row-h);
+  padding: var(--space-1-5) var(--space-2-5);
+}
+
+.hist-table thead th {
+  height: auto;
+  font-size: var(--text-label);
+}
+
+.hist-table td .pf-sub,
+.hist-table td {
+  font-variant-numeric: tabular-nums;
+}
+
+.hist-table td {
+  font-family: var(--font-num);
+}
+
+.hist-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+}
+
+.hist-table th.hist-left,
+.hist-table th.name {
+  text-align: left;
+}
+
+.hist-tag {
+  margin-left: var(--space-2);
+  padding: var(--pad-badge-y) var(--space-2);
+  border-radius: var(--r);
+  background: var(--track);
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.hist-table td .pf-sub {
+  display: block;
+  font-size: 0.87rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.hist-chart > td {
+  min-width: 0;
+  max-width: 100%;
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  white-space: normal;
+}
+
+.hist-note {
+  margin: var(--space-3) 0 0;
+  color: var(--muted);
+}

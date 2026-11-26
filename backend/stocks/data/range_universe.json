@@ -1,0 +1,814 @@
+{
+ "symbols": [
+  {
+   "symbol": "ACS.MC",
+   "group": "ibex",
+   "sector": "Construction",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "ACX.MC",
+   "group": "ibex",
+   "sector": "Steel",
+   "industry": "Steel"
+  },
+  {
+   "symbol": "AENA.MC",
+   "group": "ibex",
+   "sector": "Aviation",
+   "industry": "Airports & Air Services"
+  },
+  {
+   "symbol": "AMS.MC",
+   "group": "ibex",
+   "sector": "Tourism",
+   "industry": "Information Technology Services"
+  },
+  {
+   "symbol": "ANA.MC",
+   "group": "ibex",
+   "sector": "Construction",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "ANE.MC",
+   "group": "ibex",
+   "sector": "Energy",
+   "industry": "Utilities - Renewable"
+  },
+  {
+   "symbol": "BBVA.MC",
+   "group": "ibex",
+   "sector": "Financial Services",
+   "industry": "Banks - Diversified"
+  },
+  {
+   "symbol": "BKT.MC",
+   "group": "ibex",
+   "sector": "Financial Services",
+   "industry": "Banks - Regional"
+  },
+  {
+   "symbol": "CABK.MC",
+   "group": "ibex",
+   "sector": "Financial Services",
+   "industry": "Banks - Regional"
+  },
+  {
+   "symbol": "CLNX.MC",
+   "group": "ibex",
+   "sector": "Telecommunications",
+   "industry": "Real Estate Services"
+  },
+  {
+   "symbol": "COL.MC",
+   "group": "ibex",
+   "sector": "Real Estate",
+   "industry": "REIT - Office"
+  },
+  {
+   "symbol": "ELE.MC",
+   "group": "ibex",
+   "sector": "Energy",
+   "industry": "Utilities - Regulated Electric"
+  },
+  {
+   "symbol": "ENG.MC",
+   "group": "ibex",
+   "sector": "Energy",
+   "industry": "Utilities - Regulated Gas"
+  },
+  {
+   "symbol": "FDR.MC",
+   "group": "ibex",
+   "sector": "Manufacturing",
+   "industry": "Leisure"
+  },
+  {
+   "symbol": "FER.MC",
+   "group": "ibex",
+   "sector": "Infrastructure",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "GRF.MC",
+   "group": "ibex",
+   "sector": "Pharmaceuticals",
+   "industry": "Drug Manufacturers - General"
+  },
+  {
+   "symbol": "IAG.MC",
+   "group": "ibex",
+   "sector": "Aviation",
+   "industry": "Airlines"
+  },
+  {
+   "symbol": "IBE.MC",
+   "group": "ibex",
+   "sector": "Energy",
+   "industry": "Utilities - Diversified"
+  },
+  {
+   "symbol": "IDR.MC",
+   "group": "ibex",
+   "sector": "Information Technology",
+   "industry": "Information Technology Services"
+  },
+  {
+   "symbol": "ITX.MC",
+   "group": "ibex",
+   "sector": "Textile",
+   "industry": "Apparel Retail"
+  },
+  {
+   "symbol": "LOG.MC",
+   "group": "ibex",
+   "sector": "Logistics",
+   "industry": "Integrated Freight & Logistics"
+  },
+  {
+   "symbol": "MAP.MC",
+   "group": "ibex",
+   "sector": "Insurance",
+   "industry": "Insurance - Diversified"
+  },
+  {
+   "symbol": "MRL.MC",
+   "group": "ibex",
+   "sector": "Real Estate",
+   "industry": "REIT - Office"
+  },
+  {
+   "symbol": "MTS.MC",
+   "group": "ibex",
+   "sector": "Steel",
+   "industry": "Steel"
+  },
+  {
+   "symbol": "NTGY.MC",
+   "group": "ibex",
+   "sector": "Energy",
+   "industry": "Utilities - Regulated Gas"
+  },
+  {
+   "symbol": "PUIG.MC",
+   "group": "ibex",
+   "sector": "Clothes and Cosmetics",
+   "industry": "Household & Personal Products"
+  },
+  {
+   "symbol": "RED.MC",
+   "group": "ibex",
+   "sector": "Energy",
+   "industry": "Utilities - Regulated Electric"
+  },
+  {
+   "symbol": "REP.MC",
+   "group": "ibex",
+   "sector": "Oil and Gas",
+   "industry": "Oil & Gas Integrated"
+  },
+  {
+   "symbol": "ROVI.MC",
+   "group": "ibex",
+   "sector": "Pharmaceuticals",
+   "industry": "Drug Manufacturers - Specialty & Generic"
+  },
+  {
+   "symbol": "SAB.MC",
+   "group": "ibex",
+   "sector": "Financial Services",
+   "industry": "Banks - Diversified"
+  },
+  {
+   "symbol": "SAN.MC",
+   "group": "ibex",
+   "sector": "Financial Services",
+   "industry": "Banks - Diversified"
+  },
+  {
+   "symbol": "SCYR.MC",
+   "group": "ibex",
+   "sector": "Construction",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "SLR.MC",
+   "group": "ibex",
+   "sector": "Solar Energy",
+   "industry": "Utilities - Renewable"
+  },
+  {
+   "symbol": "TEF.MC",
+   "group": "ibex",
+   "sector": "Telecommunications",
+   "industry": "Telecom Services"
+  },
+  {
+   "symbol": "UNI.MC",
+   "group": "ibex",
+   "sector": "Financial Services",
+   "industry": "Banks - Regional"
+  },
+  {
+   "symbol": "ABNB",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Travel Services"
+  },
+  {
+   "symbol": "AEE",
+   "group": "sp500",
+   "sector": "Utilities",
+   "industry": "Utilities - Regulated Electric"
+  },
+  {
+   "symbol": "AEP",
+   "group": "sp500",
+   "sector": "Utilities",
+   "industry": "Utilities - Regulated Electric"
+  },
+  {
+   "symbol": "AFL",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Insurance - Life"
+  },
+  {
+   "symbol": "AIG",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Insurance - Diversified"
+  },
+  {
+   "symbol": "ALL",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Insurance - Property & Casualty"
+  },
+  {
+   "symbol": "ALLE",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Security & Protection Services"
+  },
+  {
+   "symbol": "APA",
+   "group": "sp500",
+   "sector": "Energy",
+   "industry": "Oil & Gas E&P"
+  },
+  {
+   "symbol": "APD",
+   "group": "sp500",
+   "sector": "Materials",
+   "industry": "Specialty Chemicals"
+  },
+  {
+   "symbol": "APTV",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Auto Parts"
+  },
+  {
+   "symbol": "AVGO",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Semiconductors"
+  },
+  {
+   "symbol": "AXON",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Aerospace & Defense"
+  },
+  {
+   "symbol": "AZO",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Auto Parts"
+  },
+  {
+   "symbol": "BAC",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Banks - Diversified"
+  },
+  {
+   "symbol": "BALL",
+   "group": "sp500",
+   "sector": "Materials",
+   "industry": "Packaging & Containers"
+  },
+  {
+   "symbol": "BEN",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Asset Management"
+  },
+  {
+   "symbol": "BLK",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Asset Management"
+  },
+  {
+   "symbol": "BXP",
+   "group": "sp500",
+   "sector": "Real Estate",
+   "industry": "REIT - Office"
+  },
+  {
+   "symbol": "CBRE",
+   "group": "sp500",
+   "sector": "Real Estate",
+   "industry": "Real Estate Services"
+  },
+  {
+   "symbol": "CCL",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Travel Services"
+  },
+  {
+   "symbol": "CDW",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Information Technology Services"
+  },
+  {
+   "symbol": "CMI",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Specialty Industrial Machinery"
+  },
+  {
+   "symbol": "CNP",
+   "group": "sp500",
+   "sector": "Utilities",
+   "industry": "Utilities - Regulated Electric"
+  },
+  {
+   "symbol": "COR",
+   "group": "sp500",
+   "sector": "Health Care",
+   "industry": "Medical Distribution"
+  },
+  {
+   "symbol": "CPRT",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Specialty Business Services"
+  },
+  {
+   "symbol": "CPT",
+   "group": "sp500",
+   "sector": "Real Estate",
+   "industry": "REIT - Residential"
+  },
+  {
+   "symbol": "CRH",
+   "group": "sp500",
+   "sector": "Materials",
+   "industry": "Building Materials"
+  },
+  {
+   "symbol": "CRM",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Software - Application"
+  },
+  {
+   "symbol": "CSCO",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Communication Equipment"
+  },
+  {
+   "symbol": "CTAS",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Specialty Business Services"
+  },
+  {
+   "symbol": "DAL",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Airlines"
+  },
+  {
+   "symbol": "DHR",
+   "group": "sp500",
+   "sector": "Health Care",
+   "industry": "Diagnostics & Research"
+  },
+  {
+   "symbol": "DIS",
+   "group": "sp500",
+   "sector": "Communication Services",
+   "industry": "Entertainment"
+  },
+  {
+   "symbol": "DOV",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Specialty Industrial Machinery"
+  },
+  {
+   "symbol": "DPZ",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Restaurants"
+  },
+  {
+   "symbol": "DXCM",
+   "group": "sp500",
+   "sector": "Health Care",
+   "industry": "Medical Devices"
+  },
+  {
+   "symbol": "ECHO",
+   "group": "sp500",
+   "sector": "Communication Services",
+   "industry": "Telecom Services"
+  },
+  {
+   "symbol": "EXPD",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Integrated Freight & Logistics"
+  },
+  {
+   "symbol": "EXR",
+   "group": "sp500",
+   "sector": "Real Estate",
+   "industry": "REIT - Industrial"
+  },
+  {
+   "symbol": "FANG",
+   "group": "sp500",
+   "sector": "Energy",
+   "industry": "Oil & Gas E&P"
+  },
+  {
+   "symbol": "FDXF",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Integrated Freight & Logistics"
+  },
+  {
+   "symbol": "FERG",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Industrial Distribution"
+  },
+  {
+   "symbol": "FICO",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Software - Application"
+  },
+  {
+   "symbol": "FIS",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Information Technology Services"
+  },
+  {
+   "symbol": "FIX",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "FRT",
+   "group": "sp500",
+   "sector": "Real Estate",
+   "industry": "REIT - Retail"
+  },
+  {
+   "symbol": "FSLR",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Solar"
+  },
+  {
+   "symbol": "GS",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Capital Markets"
+  },
+  {
+   "symbol": "HAL",
+   "group": "sp500",
+   "sector": "Energy",
+   "industry": "Oil & Gas Equipment & Services"
+  },
+  {
+   "symbol": "HRL",
+   "group": "sp500",
+   "sector": "Consumer Staples",
+   "industry": "Packaged Foods"
+  },
+  {
+   "symbol": "HSY",
+   "group": "sp500",
+   "sector": "Consumer Staples",
+   "industry": "Confectioners"
+  },
+  {
+   "symbol": "HWM",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Aerospace & Defense"
+  },
+  {
+   "symbol": "JCI",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Building Products & Equipment"
+  },
+  {
+   "symbol": "L",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Insurance - Property & Casualty"
+  },
+  {
+   "symbol": "LII",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Building Products & Equipment"
+  },
+  {
+   "symbol": "LLY",
+   "group": "sp500",
+   "sector": "Health Care",
+   "industry": "Drug Manufacturers - General"
+  },
+  {
+   "symbol": "LULU",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Apparel Retail"
+  },
+  {
+   "symbol": "MAS",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Building Products & Equipment"
+  },
+  {
+   "symbol": "MDT",
+   "group": "sp500",
+   "sector": "Health Care",
+   "industry": "Medical Devices"
+  },
+  {
+   "symbol": "MET",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Insurance - Life"
+  },
+  {
+   "symbol": "MNST",
+   "group": "sp500",
+   "sector": "Consumer Staples",
+   "industry": "Beverages - Non-Alcoholic"
+  },
+  {
+   "symbol": "MO",
+   "group": "sp500",
+   "sector": "Consumer Staples",
+   "industry": "Tobacco"
+  },
+  {
+   "symbol": "MRVL",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Semiconductors"
+  },
+  {
+   "symbol": "MTB",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Banks - Regional"
+  },
+  {
+   "symbol": "NDAQ",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Financial Data & Stock Exchanges"
+  },
+  {
+   "symbol": "NEE",
+   "group": "sp500",
+   "sector": "Utilities",
+   "industry": "Utilities - Regulated Electric"
+  },
+  {
+   "symbol": "NKE",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Footwear & Accessories"
+  },
+  {
+   "symbol": "NOC",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Aerospace & Defense"
+  },
+  {
+   "symbol": "NUE",
+   "group": "sp500",
+   "sector": "Materials",
+   "industry": "Steel"
+  },
+  {
+   "symbol": "NXPI",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Semiconductors"
+  },
+  {
+   "symbol": "OKE",
+   "group": "sp500",
+   "sector": "Energy",
+   "industry": "Oil & Gas Midstream"
+  },
+  {
+   "symbol": "ORCL",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Software - Infrastructure"
+  },
+  {
+   "symbol": "PCG",
+   "group": "sp500",
+   "sector": "Utilities",
+   "industry": "Utilities - Regulated Electric"
+  },
+  {
+   "symbol": "PEP",
+   "group": "sp500",
+   "sector": "Consumer Staples",
+   "industry": "Beverages - Non-Alcoholic"
+  },
+  {
+   "symbol": "PFE",
+   "group": "sp500",
+   "sector": "Health Care",
+   "industry": "Drug Manufacturers - General"
+  },
+  {
+   "symbol": "PKG",
+   "group": "sp500",
+   "sector": "Materials",
+   "industry": "Packaging & Containers"
+  },
+  {
+   "symbol": "PODD",
+   "group": "sp500",
+   "sector": "Health Care",
+   "industry": "Medical Devices"
+  },
+  {
+   "symbol": "PSA",
+   "group": "sp500",
+   "sector": "Real Estate",
+   "industry": "REIT - Industrial"
+  },
+  {
+   "symbol": "PTC",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Software - Application"
+  },
+  {
+   "symbol": "RF",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Banks - Regional"
+  },
+  {
+   "symbol": "RL",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Apparel Manufacturing"
+  },
+  {
+   "symbol": "ROST",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Apparel Retail"
+  },
+  {
+   "symbol": "SPG",
+   "group": "sp500",
+   "sector": "Real Estate",
+   "industry": "REIT - Retail"
+  },
+  {
+   "symbol": "SPGI",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Financial Data & Stock Exchanges"
+  },
+  {
+   "symbol": "SRE",
+   "group": "sp500",
+   "sector": "Utilities",
+   "industry": "Utilities - Diversified"
+  },
+  {
+   "symbol": "SYK",
+   "group": "sp500",
+   "sector": "Health Care",
+   "industry": "Medical Devices"
+  },
+  {
+   "symbol": "TGT",
+   "group": "sp500",
+   "sector": "Consumer Staples",
+   "industry": "Discount Stores"
+  },
+  {
+   "symbol": "TMO",
+   "group": "sp500",
+   "sector": "Health Care",
+   "industry": "Diagnostics & Research"
+  },
+  {
+   "symbol": "TSLA",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Auto Manufacturers"
+  },
+  {
+   "symbol": "TXN",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Semiconductors"
+  },
+  {
+   "symbol": "UHS",
+   "group": "sp500",
+   "sector": "Health Care",
+   "industry": "Medical Care Facilities"
+  },
+  {
+   "symbol": "ULTA",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Specialty Retail"
+  },
+  {
+   "symbol": "VLTO",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Pollution & Treatment Controls"
+  },
+  {
+   "symbol": "VRTX",
+   "group": "sp500",
+   "sector": "Health Care",
+   "industry": "Biotechnology"
+  },
+  {
+   "symbol": "WDAY",
+   "group": "sp500",
+   "sector": "Information Technology",
+   "industry": "Software - Application"
+  },
+  {
+   "symbol": "WEC",
+   "group": "sp500",
+   "sector": "Utilities",
+   "industry": "Utilities - Regulated Electric"
+  },
+  {
+   "symbol": "WM",
+   "group": "sp500",
+   "sector": "Industrials",
+   "industry": "Waste Management"
+  },
+  {
+   "symbol": "WRB",
+   "group": "sp500",
+   "sector": "Financials",
+   "industry": "Insurance - Property & Casualty"
+  },
+  {
+   "symbol": "WY",
+   "group": "sp500",
+   "sector": "Real Estate",
+   "industry": "REIT - Specialty"
+  },
+  {
+   "symbol": "YUM",
+   "group": "sp500",
+   "sector": "Consumer Discretionary",
+   "industry": "Restaurants"
+  }
+ ]
+}

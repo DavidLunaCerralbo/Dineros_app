@@ -1,0 +1,171 @@
+/* Seguimiento: Oportunidades y barra de rango 52 semanas */
+.opps {
+  margin-bottom: var(--space-8);
+}
+
+.opps-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+  margin-bottom: var(--space-2);
+}
+
+/* Valor y Sector de Oportunidades alineados a la izquierda como su columna; la acción, a la derecha */
+.opps-table thead th.name {
+  text-align: left;
+}
+
+.opps-table .add-row,
+.opps-table .in-list {
+  white-space: nowrap;
+}
+
+.scan-status {
+  margin: 0 0 var(--space-2-5);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.opps-table .col-sector {
+  max-width: 13rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+  color: var(--muted);
+}
+
+.opps-table thead th.col-sector {
+  text-align: left;
+}
+
+.add-row {
+  padding: var(--pad-row-y) var(--space-3);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r);
+  background: none;
+  color: var(--accent);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.add-row:hover {
+  background: var(--fill-2);
+}
+
+.in-list {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.more {
+  margin-top: var(--space-2-5);
+}
+
+.opps-rule {
+  max-width: 80ch;
+  margin: var(--space-1-5) 0 var(--space-3-5);
+  color: var(--muted);
+  line-height: 2;
+}
+
+.opps-rule input {
+  width: 3.6em;
+  padding: var(--space-0-5) var(--space-1-5);
+  border-radius: var(--r);
+  font-weight: 500;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.opps-empty {
+  color: var(--muted);
+}
+
+/* Etiqueta con borde, de Novedades (.mv-tag) */
+.tag-box {
+  padding: var(--pad-badge-y) var(--space-1-5);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r);
+  color: var(--accent);
+}
+
+/* Seguimiento: buscador único, filtros con el recuento a su derecha y tabla densa a todo el ancho */
+.top .add input {
+  width: 24rem;
+}
+
+.top .add button {
+  white-space: nowrap;
+}
+
+.track-filters-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-6);
+  margin-bottom: var(--space-3);
+}
+
+.track-sub {
+  margin: 0;
+  font-size: var(--text-label);
+  letter-spacing: 0.02em;
+}
+
+/* Reglas de tabla densa de Seguimiento, genéricas para que Oportunidades las reutilice */
+.track-table {
+  table-layout: auto;
+}
+
+.track-table th.name {
+  min-width: 14rem;
+}
+
+.track-table th.name .nm {
+  display: inline-block;
+  max-width: 11rem;
+  overflow: hidden;
+  vertical-align: bottom;
+  text-overflow: ellipsis;
+}
+
+/* Celda del nombre de Seguimiento: símbolo y marca «cumple tus umbrales» no encogen; el nombre cede y se recorta con puntos suspensivos (su title lo lleva entero) */
+.track-table .name-cell {
+  display: flex;
+  align-items: center;
+}
+
+.track-table .name-cell > .sym,
+.track-table .name-cell > .zone-tag {
+  flex: none;
+}
+
+.track-table .name-cell > .nm {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.track-table td:has(> .spark),
+.track-table td:has(> .spark-empty) {
+  min-width: 100px;
+}
+
+.track-table .spark-empty {
+  display: block;
+  text-align: right;
+}
+
+.track-table .remove {
+  min-height: 32px;
+  min-width: 32px;
+}
+
+/* Aviso de «Deshacer»: la región role=status no ocupa sitio, solo su contenido fijo */
+.notice .undo {
+  box-shadow: var(--shadow-tip);
+}

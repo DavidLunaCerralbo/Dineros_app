@@ -1,0 +1,340 @@
+/* Ficha de empresa */
+/* D-M3: la ficha toma el foco al abrirse; solo pinta aro si el foco viene del teclado */
+.ficha:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Regresar: texto discreto a la izquierda, sobre la cabecera; no compite con el titular */
+.profile-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin: 0 0 var(--space-2) calc(-1 * var(--space-2));
+  padding: var(--space-1-5) var(--space-2);
+  border: 0;
+  border-radius: var(--r);
+  background: none;
+  color: var(--muted);
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: color 0.15s, background-color 0.15s;
+}
+
+.profile-back:hover {
+  background: var(--fill-2);
+  color: var(--ink);
+}
+
+/* Cabecera en tratamiento de titular: nombre grande, precio y variación debajo */
+.profile-head {
+  padding: var(--space-6) var(--space-8) var(--space-5);
+}
+
+.profile-title.headline {
+  max-width: 22ch;
+  margin: 0;
+}
+
+.profile-head .panel-summary {
+  margin-top: var(--space-3-5);
+  font-size: 1.05rem;
+}
+
+/* Marca «en zona» bajo el resumen: etiqueta y la cifra que lo mete en zona, recuadrada */
+.profile-zone {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  margin: var(--space-3) 0 0;
+}
+
+.profile-zone .zone-tag {
+  margin-left: 0;
+}
+
+.profile-zone-fig {
+  color: var(--muted);
+}
+
+.profile-zone-fig .zone-hit {
+  color: var(--ink);
+  font-family: var(--font-num);
+  font-variant-numeric: tabular-nums;
+}
+
+.profile-zone-fig .zone-hit.down {
+  color: var(--down);
+}
+
+.profile-price {
+  color: var(--ink);
+  font-family: var(--font-num);
+  font-size: 1.8rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.profile-btn {
+  padding: var(--space-1-5) var(--space-4);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r);
+  background: none;
+  cursor: pointer;
+}
+
+.profile-btn:hover:not(:disabled) {
+  background: var(--fill-2);
+}
+
+.profile-btn-primary {
+  border-color: transparent;
+  background: var(--ink);
+  color: var(--on-ink);
+  font-weight: 500;
+}
+
+.profile-btn-primary:hover:not(:disabled) {
+  background: var(--ink-hover);
+}
+
+.profile-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.profile-tag {
+  padding: var(--space-1) var(--space-2-5);
+  border-radius: var(--r);
+  background: var(--track);
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Gráfica y tarjetas: una columna en estrecho; desde 1200px, gráfica a la izquierda y tarjetas apiladas a la derecha */
+.profile-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: start;
+}
+
+@media (min-width: 1200px) {
+  .profile-body {
+    grid-template-columns: minmax(0, 1fr) clamp(400px, 28vw, 480px);
+  }
+}
+
+.profile-side {
+  display: grid;
+  /* minmax(0, 1fr): la columna no crece con su contenido (barras de dividendos, valores largos) */
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+/* Tarjetas laterales compactas: el hueco entre ellas es el gap, sin el margen inferior de .panel */
+.profile-side .panel {
+  min-width: 0;
+  margin-bottom: 0;
+  padding: var(--space-4) var(--space-5) var(--space-2);
+}
+
+.profile-side .panel h3 {
+  margin: 0 0 var(--space-2);
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.profile-dl {
+  margin: 0;
+}
+
+.profile-dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--pad-tab-y) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.profile-dl > div:last-child {
+  border-bottom: 0;
+}
+
+.profile-dl dt {
+  flex: none;
+  color: var(--muted);
+}
+
+/* Un valor largo («0,27 USD · ex 12 nov 2026») parte línea en vez de ensanchar la columna */
+.profile-dl dd {
+  min-width: 0;
+  margin: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+  font-family: var(--font-num);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.profile-none {
+  margin: 0;
+  color: var(--muted);
+}
+
+.div-bars-scroll {
+  /* En estrecho la gráfica conserva su tamaño natural y se desplaza, para que los rótulos de 11px sigan legibles */
+  overflow-x: auto;
+  margin-top: var(--space-2);
+}
+
+.div-bars {
+  display: block;
+  width: 100%;
+  max-height: 160px;
+}
+
+.div-bars .bar {
+  fill: var(--series-1);
+}
+
+/* D-M4: «en curso» sin opacidad (3:1 sobre el fondo): tono más claro y borde discontinuo */
+.div-bars .bar.partial {
+  fill: color-mix(in srgb, var(--series-1) 55%, var(--ink-hover));
+  stroke: var(--ink);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 2;
+}
+
+.div-bars text {
+  fill: var(--muted);
+  font-family: var(--font-num);
+  font-size: 11px;
+}
+
+.div-bars .amount {
+  fill: var(--ink);
+}
+
+/* La ficha anterior, mientras llega la del valor nuevo */
+.profile-side.is-loading {
+  opacity: 0.5;
+  transition: opacity 0.2s;
+}
+
+/* Bloque «Clasificación» de fondos y ETF: formulario en el estilo de Fondos y Mi cartera */
+.cls {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.cls-class,
+.cls-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+.cls-state {
+  margin: 0;
+  color: var(--ink);
+}
+
+.cls-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+
+.cls select,
+.cls input {
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.cls-split {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5) var(--space-6);
+  border: 1px solid var(--rule);
+  border-radius: var(--r);
+  background: var(--surface);
+}
+
+.cls-rows {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cls-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--pad-tab-y) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.cls-row select {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.cls-row input {
+  width: 6ch;
+  font-family: var(--font-num);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.cls-row input[aria-invalid='true'] {
+  border-color: var(--down);
+}
+
+.cls-unit {
+  color: var(--muted);
+}
+
+.cls-x {
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  min-width: 28px;
+  min-height: 28px;
+  border-radius: var(--r);
+}
+
+.cls-x:hover {
+  color: var(--ink);
+  background: var(--track);
+}
+
+.cls-other {
+  border-bottom: 0;
+  color: var(--muted);
+}
+
+.cls-other .cls-rest {
+  margin-left: auto;
+  font-family: var(--font-num);
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,13 @@
+[
+  {"name": "las dos razones", "min_drop": 0.15, "max_pe": 15, "row": {"from_52w_high": -0.3, "pe": 10}, "reasons": ["drop", "pe"], "in_zone": true},
+  {"name": "solo la caída con los dos umbrales", "min_drop": 0.15, "max_pe": 15, "row": {"from_52w_high": -0.25, "pe": 30}, "reasons": ["drop"], "in_zone": false},
+  {"name": "solo el PER con los dos umbrales", "min_drop": 0.15, "max_pe": 15, "row": {"from_52w_high": -0.05, "pe": 11.8}, "reasons": ["pe"], "in_zone": false},
+  {"name": "caída exacta en el umbral", "min_drop": 0.15, "max_pe": null, "row": {"from_52w_high": -0.15, "pe": null}, "reasons": ["drop"], "in_zone": true},
+  {"name": "PER igual al umbral", "min_drop": null, "max_pe": 15, "row": {"from_52w_high": null, "pe": 15}, "reasons": ["pe"], "in_zone": true},
+  {"name": "PER cero no cuenta", "min_drop": null, "max_pe": 15, "row": {"from_52w_high": -0.5, "pe": 0}, "reasons": [], "in_zone": false},
+  {"name": "PER negativo no cuenta", "min_drop": 0.15, "max_pe": 15, "row": {"from_52w_high": -0.05, "pe": -3}, "reasons": [], "in_zone": false},
+  {"name": "from_52w_high y pe nulos", "min_drop": 0.15, "max_pe": 15, "row": {"from_52w_high": null, "pe": null}, "reasons": [], "in_zone": false},
+  {"name": "solo umbral de caída definido", "min_drop": 0.15, "max_pe": null, "row": {"from_52w_high": -0.4, "pe": 5}, "reasons": ["drop"], "in_zone": true},
+  {"name": "solo umbral de PER definido", "min_drop": null, "max_pe": 15, "row": {"from_52w_high": -0.4, "pe": 5}, "reasons": ["pe"], "in_zone": true},
+  {"name": "ningún umbral definido", "min_drop": null, "max_pe": null, "row": {"from_52w_high": -0.5, "pe": 5}, "reasons": [], "in_zone": false}
+]

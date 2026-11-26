@@ -1,0 +1,83 @@
+{
+ "zones": [
+  {
+   "id": "z1",
+   "role": "resistance",
+   "low": 15.867924344471046,
+   "high": 16.10773731040637,
+   "touches": 9,
+   "last_touch": "2026-07-28",
+   "flipped": false,
+   "broken_at": null,
+   "extreme": null,
+   "distance_atr": 0.6945805054345251,
+   "strength": 1.0
+  },
+  {
+   "id": "z2",
+   "role": "support",
+   "low": 15.164953610297518,
+   "high": 15.39414253410432,
+   "touches": 15,
+   "last_touch": "2026-10-15",
+   "flipped": false,
+   "broken_at": null,
+   "extreme": null,
+   "distance_atr": 1.3891996135359255,
+   "strength": 0.2528492947675346
+  },
+  {
+   "id": "z3",
+   "role": "support",
+   "low": 14.7010610159606,
+   "high": 15.034671791981514,
+   "touches": 3,
+   "last_touch": "2026-04-08",
+   "flipped": true,
+   "broken_at": "2026-10-28",
+   "extreme": null,
+   "distance_atr": 2.9702184905739792,
+   "strength": 0.12083225684329522
+  },
+  {
+   "id": "z4",
+   "role": "support",
+   "low": 14.364662,
+   "high": 14.61,
+   "touches": 10,
+   "last_touch": "2026-10-20",
+   "flipped": false,
+   "broken_at": null,
+   "extreme": null,
+   "distance_atr": 4.838003656352445,
+   "strength": 0.30232559769902867
+  },
+  {
+   "id": "z5",
+   "role": "support",
+   "low": 13.575304877177514,
+   "high": 13.80650227701941,
+   "touches": 6,
+   "last_touch": "2026-06-03",
+   "flipped": false,
+   "broken_at": null,
+   "extreme": "min",
+   "distance_atr": 8.371935403307853,
+   "strength": 0.6199665652690919
+  },
+  {
+   "id": "z6",
+   "role": "resistance",
+   "low": 17.66665443733343,
+   "high": 18.00793976582966,
+   "touches": 2,
+   "last_touch": "2025-04-29",
+   "flipped": false,
+   "broken_at": null,
+   "extreme": "max",
+   "distance_atr": 8.605728474579417,
+   "strength": 0.32500565240143875
+  }
+ ],
+ "price_zone": null
+}
